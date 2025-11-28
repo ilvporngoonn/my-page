@@ -1,0 +1,75 @@
+body {
+    background-color: #000;
+    color: #0aff0a;
+    font-family: "Courier New", monospace;
+    padding: 20px;
+}
+
+h1, h2 {
+    color: #0aff0a;
+    text-shadow: 0 0 10px #0aff0a;
+}
+
+a {
+    color: #ff0048;
+    text-decoration: none;
+    font-weight: bold;
+    text-shadow: 0 0 5px #ff0048;
+}
+
+a:hover {
+    color: #fff;
+    text-shadow: 0 0 10px #fff;
+}
+
+img {
+    /* 白黒は消してカラーに */
+    filter: contrast(150%) brightness(90%);
+    border: 2px solid #0aff0a;
+}
+
+p {
+    line-height: 1.5;
+}
+
+/* 点滅テキスト */
+.blink {
+    animation: blink 0.8s infinite;
+}
+
+@keyframes blink {
+    50% { opacity: 0; }
+}
+
+/* 区切り線（ASCII風） */
+.hr {
+    margin: 30px 0;
+    color: #044b04;
+    font-size: 14px;
+}
+
+/* スマホ用調整 */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    img {
+        width: 100%;  /* 画面幅いっぱいに広がる */
+        height: auto; /* 縦横比を維持 */
+    }
+
+    p {
+        line-height: 1.4;
+    }
+}
+
